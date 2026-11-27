@@ -1,0 +1,37 @@
+[1mdiff --git a/README.md b/README.md[m
+[1mindex 6f6103e..8319a6b 100644[m
+[1m--- a/README.md[m
+[1m+++ b/README.md[m
+[36m@@ -10,6 +10,32 @@[m [mfrontend, a Node.js/Express backend, and MongoDB Atlas.[m
+ > notifications are currently simulated; the application does **not**[m
+ > send real SMS or WhatsApp messages or contact emergency services.[m
+ [m
+[32m+[m[32m## 🚀 Live Application & Deployment[m
+[32m+[m
+[32m+[m[32m**Project Status: Successfully Deployed**[m
+[32m+[m
+[32m+[m[32m| Resource | Link |[m
+[32m+[m[32m|---|---|[m
+[32m+[m[32m| 🌐 Live Application | https://13-127-217-122.sslip.io |[m
+[32m+[m[32m| ☁️ AWS Production Deployment | https://13-127-217-122.sslip.io |[m
+[32m+[m[32m| 📂 GitHub Repository | https://github.com/OrchidCoder/SHIELDHER- |[m
+[32m+[m
+[32m+[m[32m### AWS Deployment Architecture[m
+[32m+[m
+[32m+[m[32mSHIELDHER is deployed using:[m
+[32m+[m
+[32m+[m[32m- **IAM:** Identity and access management[m
+[32m+[m[32m- **VPC:** Network infrastructure[m
+[32m+[m[32m- **EC2:** Backend application hosting[m
+[32m+[m[32m- **EBS:** EC2 storage[m
+[32m+[m[32m- **S3:** Frontend static file hosting[m
+[32m+[m
+[32m+[m[32m**Technologies:** React, Vite, Node.js, Express, MongoDB Atlas, Nginx and HTTPS.[m
+[32m+[m
+[32m+[m[32mThe application is accessible through a secure HTTPS endpoint. GPS functionality requires browser location permission.[m
+[32m+[m
+[32m+[m[32m**Important:** Emergency SMS and WhatsApp notifications are simulated. The application does not automatically contact police or emergency services.[m
+[32m+[m
+ ## Table of Contents[m
+ [m
+ -   [Features](#features)[m
